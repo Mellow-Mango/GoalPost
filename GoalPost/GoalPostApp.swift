@@ -8,10 +8,8 @@
 import SwiftUI
 
 @main
-struct GoalPostApp: App {
+struct GoalPost: App {
     var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
+        MyScene()
     }
 }
